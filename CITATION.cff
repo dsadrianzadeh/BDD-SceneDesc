@@ -1,0 +1,90 @@
+# TODO: replace the remaining TODO values before release, and validate
+# the file (for example, with `cffconvert --validate`).
+cff-version: 1.2.0
+message: "If you use this code or the BDD-SceneDesc dataset, please cite the papers below."
+type: software
+title: "BDD-SceneDesc: paraphrasing pipeline"
+authors:
+  - family-names: "Sadrian Zadeh"
+    given-names: "Danial"
+repository-code: "https://github.com/dsadrianzadeh/BDD-SceneDesc"
+license: MIT
+keywords:
+  - image captioning
+  - driving scenes
+  - paraphrasing
+  - data augmentation
+  - large language models
+preferred-citation:
+  type: article
+  title: "TODO: title of the Pattern Recognition Letters paper"
+  authors:
+    - family-names: "Sadrian Zadeh"
+      given-names: "Danial"
+    # TODO: add the co-authors in the order of the paper.
+  journal: "Pattern Recognition Letters"
+  year: 2026
+  # TODO: add the DOI once published, or the arXiv identifier before then.
+references:
+  - type: conference-paper
+    title: "SCST-Based Advantage Exploitation for Captioning: An Application in Traffic Scene Understanding"
+    authors:
+      - family-names: "Sadrian Zadeh"
+        given-names: "Danial"
+      - family-names: "Moshiri"
+        given-names: "Behzad"
+      - family-names: "Basir"
+        given-names: "Otman A."
+    collection-title: "2026 IEEE Canadian Conference on Electrical and Computer Engineering (CCECE)"
+    conference:
+      name: "2026 IEEE Canadian Conference on Electrical and Computer Engineering (CCECE)"
+      city: "Montreal"
+      region: "QC"
+      country: "CA"
+    publisher:
+      name: "IEEE"
+    year: 2026
+    month: 5
+    start: 794
+    end: 801
+    doi: "10.1109/CCECE68150.2026.11610500"
+    url: "https://ieeexplore.ieee.org/document/11610500/"
+  - type: article
+    title: "Vision-Based Natural Language Scene Understanding for Autonomous Driving: An Extended Dataset and a New Model for Traffic Scene Description Generation"
+    authors:
+      - family-names: "Sadrian Zadeh"
+        given-names: "Danial"
+      - family-names: "Basir"
+        given-names: "Otman A."
+      - family-names: "Moshiri"
+        given-names: "Behzad"
+    journal: "arXiv"
+    year: 2026
+    doi: "10.48550/arXiv.2601.14438"
+    url: "https://arxiv.org/abs/2601.14438"
+  - type: conference-paper
+    title: "BDD100K: A Diverse Driving Dataset for Heterogeneous Multitask Learning"
+    authors:
+      - family-names: "Yu"
+        given-names: "Fisher"
+      - family-names: "Chen"
+        given-names: "Haofeng"
+      - family-names: "Wang"
+        given-names: "Xin"
+      - family-names: "Xian"
+        given-names: "Wenqi"
+      - family-names: "Chen"
+        given-names: "Yingying"
+      - family-names: "Liu"
+        given-names: "Fangchen"
+      - family-names: "Madhavan"
+        given-names: "Vashisht"
+      - family-names: "Darrell"
+        given-names: "Trevor"
+    collection-title: "2020 IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)"
+    publisher:
+      name: "IEEE"
+    year: 2020
+    start: 2633
+    end: 2642
+    doi: "10.1109/CVPR42600.2020.00271"
